@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E02B5E1D-54CE-48FA-BD8F-0C90E9B892FC}|TCP_CHAT\\Server.csproj|c:\\users\\akou0\\source\\repos\\tcp_chat\\tcp_chat\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02B5E1D-54CE-48FA-BD8F-0C90E9B892FC}|TCP_CHAT\\Server.csproj|solutionrelative:tcp_chat\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D01703E-B4DB-456C-908C-C99EFE514183}|Client\\Client.csproj|c:\\users\\akou0\\source\\repos\\tcp_chat\\client\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D01703E-B4DB-456C-908C-C99EFE514183}|Client\\Client.csproj|solutionrelative:client\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D01703E-B4DB-456C-908C-C99EFE514183}|Client\\Client.csproj|c:\\users\\akou0\\source\\repos\\tcp_chat\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D01703E-B4DB-456C-908C-C99EFE514183}|Client\\Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02B5E1D-54CE-48FA-BD8F-0C90E9B892FC}|TCP_CHAT\\Server.csproj|c:\\users\\akou0\\source\\repos\\tcp_chat\\tcp_chat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02B5E1D-54CE-48FA-BD8F-0C90E9B892FC}|TCP_CHAT\\Server.csproj|solutionrelative:tcp_chat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\Client\\Client.cs",
+              "RelativeDocumentMoniker": "Client\\Client.cs",
+              "ToolTip": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\Client\\Client.cs",
+              "RelativeToolTip": "Client\\Client.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T15:07:52.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\Client\\Program.cs",
+              "RelativeDocumentMoniker": "Client\\Program.cs",
+              "ToolTip": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\Client\\Program.cs",
+              "RelativeToolTip": "Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:48:28.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Server.cs",
+              "DocumentMoniker": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\TCP_CHAT\\Server.cs",
+              "RelativeDocumentMoniker": "TCP_CHAT\\Server.cs",
+              "ToolTip": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\TCP_CHAT\\Server.cs",
+              "RelativeToolTip": "TCP_CHAT\\Server.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAowCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:59:00.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\TCP_CHAT\\Program.cs",
+              "RelativeDocumentMoniker": "TCP_CHAT\\Program.cs",
+              "ToolTip": "C:\\Users\\akou0\\source\\repos\\TCP_CHAT\\TCP_CHAT\\Program.cs",
+              "RelativeToolTip": "TCP_CHAT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:58:38.427Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 73,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
